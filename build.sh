@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euox pipefail
+rclone sync -P b2:os-terr5 ./input
+./prepare_mosaic.sh
+./build_raster_tiles.sh
+echo "All done!"
