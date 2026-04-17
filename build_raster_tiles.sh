@@ -20,7 +20,7 @@ command -v gdalwarp >/dev/null || { echo "ERROR: gdalwarp not found" >&2; exit 1
 
 INPUT_VRT="${1:-./scratch/mosaic/mosaic.vrt}"
 WORK_DIR="${2:-./scratch/raster}"
-OUTPUT_FILE="${3:-./out/os_terrain_5_rgb.mbtiles}"
+OUTPUT_FILE="${3:-./out/edu.os-terrain-5-rgb.mbtiles}"
 
 mkdir -p "$WORK_DIR"
 mkdir -p "$(dirname "$OUTPUT_FILE")"
